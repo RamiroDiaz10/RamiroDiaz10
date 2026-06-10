@@ -1,16 +1,23 @@
 ## Hi there 👋
 
-<!--
-**RamiroDiaz10/RamiroDiaz10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="git.jfif" alt="Banner GitHub">
+</p>
+# 👋 Hola, soy Ramiro Diaz
 
-Here are some ideas to get you started:
+💻 Full Stack Developer Junior
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Estudiante de Ingeniería de Software
+
+🚀 Tecnologías:
+- HTML
+- CSS
+- JavaScript
+- Java
+- Node.js
+- MongoDB
+- Git
+
+📫 Contacto:
+- LinkedIn: https://www.linkedin.com/in/jose-ramiro-diaz-aguirre-fullstack-developer/
+- Email: jramiroda10@gamil.com
