@@ -9,7 +9,7 @@ Apasionado por el desarrollo web y la creación de soluciones tecnológicas. Act
 ## 🚀 Tecnologías
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mongodb,java,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,react,nodejs,mongodb,java,git,github,vscode" />
 </p>
 
 ### Frontend
